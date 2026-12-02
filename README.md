@@ -1,12 +1,12 @@
 # Weakpoint Lock-On (HellForge gameplay mod)
 
-**Version 3.0.0.** A fixed set of lock-on changes for HellForge that move the lock-on point of many enemies and structures to a weak point (heads, joints, fabricator frames), so lock-on weapons aim there. Sentries, Arc weapons and flamethrowers aim through the same point, so they follow it too.
+**Version 3.0.1.** A fixed set of lock-on changes for HellForge that move the lock-on point of many enemies and structures to a weak point (heads, joints, fabricator frames), so lock-on weapons aim there. Sentries, Arc weapons and flamethrowers aim through the same point, so they follow it too.
 
 Built to work in tandem with [Hellforge Rebalanced](https://github.com/Telair-JC/hellforge-rebalanced).
 
 ## Download
 
-Get `weakpoint-lockon-3.0.0.zip` from [Releases](../../releases).
+Get `weakpoint-lockon-3.0.1.zip` from [Releases](../../releases).
 
 ## Install
 
